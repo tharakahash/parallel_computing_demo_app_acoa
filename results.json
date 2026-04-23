@@ -1,0 +1,68 @@
+{
+    "m1": {
+        "matrix": {
+            "sequential": 0.0486,
+            "parallel": {
+                "2": {
+                    "time": 0.009,
+                    "speedup": 5.4,
+                    "efficiency": 270.0
+                },
+                "4": {
+                    "time": 0.0156,
+                    "speedup": 3.12,
+                    "efficiency": 78.0
+                }
+            },
+            "best_speedup": 5.4,
+            "best_par_time": 0.009
+        },
+        "image": {
+            "sequential": 0.0063,
+            "parallel": {
+                "2": {
+                    "time": 0.0104,
+                    "speedup": 0.61,
+                    "efficiency": 30.5
+                },
+                "4": {
+                    "time": 0.0195,
+                    "speedup": 0.32,
+                    "efficiency": 8.0
+                }
+            },
+            "best_speedup": 0.61,
+            "best_par_time": 0.0104
+        }
+    },
+    "m2": {
+        "static_time": 1.115,
+        "static_idle": 0.895,
+        "dynamic_time": 0.963,
+        "dynamic_idle": 0.287,
+        "winner": "Dynamic",
+        "task_count": 16,
+        "n_procs": 4
+    },
+    "m4": {
+        "false_sharing": 16.008,
+        "true_sharing": 1.7217,
+        "aligned": 16.1498,
+        "false_overhead_pct": -0.9,
+        "true_overhead_pct": -89.3
+    },
+    "m3": {
+        "contended": 1.184,
+        "controlled": 0.632,
+        "reduction": 46.6,
+        "n_procs": 8,
+        "transfers": 40
+    },
+    "m5": {
+        "seq_time": 12.45,
+        "best_par_time": 3.85,
+        "peak_speedup": 3.23,
+        "avg_cpu_util": 78.5,
+        "peak_mem_mb": 1240
+    }
+}
